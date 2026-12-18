@@ -1,0 +1,36 @@
+main {
+  width: 100%;
+  max-width: 600px;
+  background-color: #e3f1fb;
+}
+
+p {
+  background-color: #a8d8f4;
+  line-height: 32px;
+}
+
+
+.fixed {
+  width: 200px;
+}
+
+.fluid {
+  width: 50%;
+}
+
+
+.grow {
+  min-height: 64px;
+}
+
+.scroll {
+  max-height: 64px;
+  overflow: auto;
+}
+
+.cover {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 16 / 9;
+  background-color: #155E93;
+}
